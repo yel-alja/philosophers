@@ -23,11 +23,13 @@ This project demonstrates:
 ### Installation
 ```bash
 # Clone the repository
-git@github.com:yel-alja/philosophers.git
+git clone git@github.com:yel-alja/philosophers.git
 
 # Navigate into the project
-cd philosopher42
+cd philosophers/philo
 
 # Compilation
 make
 
+#test
+./philo 5 800 200 200 
