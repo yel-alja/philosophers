@@ -23,7 +23,7 @@ This project demonstrates:
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/philosopher42.git
+git clone https://github.com/yel-alja/philosopher42.git
 
 # Navigate into the project
 cd philosopher42
